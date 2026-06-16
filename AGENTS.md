@@ -33,14 +33,14 @@ Three analysis templates, each with template variables (`{stock_code}`, `{stock_
 
 ## thsdk 登录配置
 
-thsdk 需要同花顺账户认证才能正常连接。认证信息通过 `config.json` 文件配置，由 agent 在首次连接时读取并初始化。
+thsdk 可通过游客账户连接（无需认证），但临时账户可能随时失效。**推荐**配置正式同花顺账户以保证连接稳定性。认证信息通过 `config.json` 文件配置，由 agent 在首次连接时读取。
 
 ### 认证流程
 
 1. **读取配置**：从项目根目录 `config.json` 读取 `thsdk` 字段中的 `username`、`password` 和 `mac`（可选）
 2. **初始化连接**：将配置传入 `THS` 构造函数：`THS({'username': '...', 'password': '...', 'mac': '...'})`
-3. **连接验证**：调用 `connect()`，检查返回的 `Response.success` 属性
-4. **认证失败处理**：如 `success=False`，全部 thsdk 数据请求跳过，统一标注 `数据获取失败（thsdk 认证未配置）`
+3. **连接验证**：调用 `connect()`，检查返回的 `Response.success` 属性。认证通过后调用 `search_symbols("茅台")` 测试数据连通性
+4. **认证失败处理**：如 `connect()` 返回 `success=False` 或 `search_symbols()` 测试失败，全部 thsdk 数据请求跳过，统一标注 `数据获取失败（thsdk 认证未配置）`
 
 ### 代码示例
 
@@ -62,8 +62,13 @@ if not resp.success:
     print("数据获取失败（thsdk 认证未配置）")
     # 后续所有 thsdk 数据请求直接标注此信息
 else:
-    # 认证通过，正常获取数据
-    ...
+    # 5. 验证数据连通性
+    test = ths.search_symbols("茅台")
+    if not test.success or not test.data:
+        print("数据获取失败（thsdk 认证未配置）")
+    else:
+        # 认证通过，正常获取数据
+        ...
 ```
 
 ### 凭证安全
@@ -193,7 +198,7 @@ with THS() as ths:          # 自带 connect/disconnect，推荐
 thsdk 的不同接口支持不同市场。执行分析时，**必须**按以下优先级链尝试获取数据。
 
 **优先级规则**：
-1. **认证检查**：每个 thsdk 调用前先确认连接状态。若 `connect()` 返回 `success=False`，判定 thsdk 不可用，所有数据直接标注 `数据获取失败（thsdk 认证未配置）`
+1. **认证检查**：每个 thsdk 调用前先确认连接状态。若 `connect()` 返回 `success=False` 或后 续 `search_symbols()` 数据测试失败，判定 thsdk 不可用，所有数据直接标注 `数据获取失败（thsdk 认证未配置）`
 2. **thsdk 优先**：每个数据点先用 thsdk 对应方法尝试
 3. **thsdk 失败 → web_search / webfetch**：thsdk 返回 `success=False` 或字段为 `2147483648`（空值标记）时，立即用 web_search/webfetch 补充，**不能直接输出"数据获取失败"**
 4. **web_search 也失败 → 标注来源**：标注 `数据获取失败（已尝试 thsdk + web_search）`
@@ -327,6 +332,8 @@ Read(file, limit=20)  # 提取书名 + 目录章节标题
 #### 第二步：关键词评分
 
 根据分析类型提取特征关键词，逐本书评分（不区分大小写）：
+
+> **说明**：以下关键词表是**固定评分标准**，确保筛选算法的确定性和可重复性。它与执行流程中的**动态搜索关键词**（从价格行为/估值特征中实时提取）用途不同：筛选阶段用固定词表保证一致性，搜索阶段用动态规则保证灵活性。
 
 **短线/技术面分析关键词**：
 ```
