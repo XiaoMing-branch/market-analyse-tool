@@ -7,7 +7,7 @@ A stock analysis repository. An AI agent reads a prompt template from `prompts/`
 ## Entrypoints
 
 - **No app code, no framework.** Everything runs through the AI agent (OpenCode/Sisyphus). The agent reads templates and generates analysis on demand.
-- The only code dependency is `thsdk 1.7.18` (Python 3.13.5, pip 26.1.1). No `requirements.txt` or `pyproject.toml` exists — thsdk is installed globally.
+- The only code dependency is `thsdk 1.7.18` (Python 3.13.5, pip 26.1.1). `requirements.txt` locks the version (`thsdk~=1.7.18`) at the project root.
 
 ## Trigger phrases
 
@@ -462,9 +462,10 @@ foreach ($f in Get-ChildItem doc/*.md) { Select-String -Path $f -Pattern "趋势
 ## Git
 
 - Single `main` branch, origin at `git@github.com:XiaoMing-branch/market-analyse-tool.git`
-- Only 2 commits: initial + book/prompt setup
+- ~5 commits: initial setup + book/prompts + thsdk auth/config + dynamic doc/filtering + prompt fallbacks
 - Author: `Ming <149638375+XiaoMing-branch@users.noreply.github.com>`
-- **No `.gitignore`** — be careful not to commit large files (epubs, mobis, azw3s are already tracked)
+- **`.gitignore` exists** — excludes epub/mobi/azw3, __pycache__/, .env, config.json
+- **`requirements.txt` exists** — locks thsdk~=1.7.18
 - **No tags, no stashes**
 
 ## Style conventions
