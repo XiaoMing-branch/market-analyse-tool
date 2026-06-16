@@ -1,0 +1,6 @@
+*.epub
+*.mobi
+*.azw3
+__pycache__/
+.env
+config.json

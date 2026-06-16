@@ -1,0 +1,7 @@
+{
+  "thsdk": {
+    "username": "YOUR_THS_USERNAME",
+    "password": "YOUR_THS_PASSWORD",
+    "_comment": "填写你的同花顺账号。将 config.example.json 复制为 config.json 后填入真实凭证。"
+  }
+}
