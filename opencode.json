@@ -1,0 +1,25 @@
+{
+  "agent": {
+    "model": "opencode/deepseek-v4-flash-free"
+  },
+  "task": {
+    "defaultModel": "opencode/deepseek-v4-flash-free",
+    "categories": {
+      "quick": "opencode/deepseek-v4-flash-free",
+      "visual-engineering": "opencode/deepseek-v4-flash-free",
+      "artistry": "opencode/deepseek-v4-flash-free",
+      "ultrabrain": "opencode/deepseek-v4-flash-free",
+      "deep": "opencode/deepseek-v4-flash-free",
+      "unspecified-low": "opencode/deepseek-v4-flash-free",
+      "unspecified-high": "opencode/deepseek-v4-flash-free",
+      "writing": "opencode/deepseek-v4-flash-free"
+    },
+    "subagentTypes": {
+      "explore": "opencode/deepseek-v4-flash-free",
+      "librarian": "opencode/deepseek-v4-flash-free",
+      "oracle": "opencode/deepseek-v4-flash-free",
+      "metis": "opencode/deepseek-v4-flash-free",
+      "momus": "opencode/deepseek-v4-flash-free"
+    }
+  }
+}

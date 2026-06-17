@@ -166,165 +166,6 @@
 
 目录 
 
-[推荐序](index_split_001.html#filepos14368)
-
-[自序](index_split_002.html#filepos16802)
-
-[引言 会计是什么？](index_split_003.html#filepos19900)
-
-[资产负债表——企业的单反相机](index_split_004.html#filepos25142)
-
-> > [在会计眼中，企业都在忙些什么？](index_split_004.html#filepos25260)
-
-> > [流动资产包含哪些项目？](index_split_005.html#filepos30591)
-
-> > [非流动资产是什么？](index_split_006.html#filepos39037)
-
-> > [孤立的资产怎么组成鲜活的企业？](index_split_007.html#filepos43015)
-
-> > [资产如何计价？](index_split_008.html#filepos47835)
-
-> > [历史成本有哪些含义？](index_split_009.html#filepos52888)
-
-> > [哪些概念容易与资产混淆？](index_split_010.html#filepos55703)
-
-> > [有多少负债要还？](index_split_011.html#filepos58106)
-
-> > [股东都有些什么权益？](index_split_012.html#filepos65596)
-
-> > [资产负债表透露了什么信息？](index_split_013.html#filepos73311)
-
-[利润表——企业的摄像机](index_split_014.html#filepos77949)
-
-> > [获取利润的第一步是什么？](index_split_014.html#filepos78058)
-
-> > [获取利润的第三步是什么？](index_split_015.html#filepos87275)
-
-> > [获取利润的第四步是什么？](index_split_016.html#filepos90335)
-
-> > [获取利润的最后一步是什么？](index_split_017.html#filepos94110)
-
-> > [第二张财务报表是什么？](index_split_018.html#filepos97344)
-
-[财务报表的诞生和内在逻辑](index_split_019.html#filepos100531)
-
-> > [对于新公司来说，什么才是头等大事？](index_split_019.html#filepos100643)
-
-> > [生产成本在哪里？](index_split_020.html#filepos103833)
-
-> > [为什么会有人做赔本的买卖？](index_split_021.html#filepos107546)
-
-> > [固定成本“搞出”了什么乱子？](index_split_022.html#filepos110538)
-
-> > [销售活动对财务报表有什么影响？](index_split_023.html#filepos114220)
-
-> > [研究支出对财务报表做了什么？](index_split_024.html#filepos118518)
-
-> > [财务报表怎样诞生？](index_split_025.html#filepos126115)
-
-> > [资产负债表与利润表之间有什么关系？](index_split_026.html#filepos133006)
-
-[解剖现金流量表](index_split_027.html#filepos134915)
-
-> > [现金流量表的真相是什么？](index_split_027.html#filepos135012)
-
-> > [一家公司的现金是怎样流入和流出的？](index_split_028.html#filepos138991)
-
-> > [现金流量表为什么存在？](index_split_029.html#filepos143338)
-
-> > [现金流量表是怎样产生的？](index_split_030.html#filepos147025)
-
-[活用三张报表，打通财务数据经脉](index_split_031.html#filepos160336)
-
-> > [为什么每家企业都需要这三张财务报表？](index_split_031.html#filepos160457)
-
-> > [银行家和投资专家最爱哪张报表？](index_split_032.html#filepos164253)
-
-> > [收购时，资产和负债谁更“危险”？](index_split_033.html#filepos168221)
-
-> > [怎么做同型分析？](index_split_034.html#filepos170549)
-
-> > [怎样用比率分析企业的盈利能力？](index_split_035.html#filepos175255)
-
-> > [什么是企业的营运能力？](index_split_036.html#filepos181990)
-
-> > [一家公司的短期偿债能力怎么样？](index_split_037.html#filepos188709)
-
-> > [企业的长期偿债能力是什么？](index_split_038.html#filepos195881)
-
-[找出影响财务数据的因素](index_split_039.html#filepos206255)
-
-> > [影响财务数据的因素有哪些？](index_split_039.html#filepos206364)
-
-> > [行业大环境对企业做了些什么？](index_split_040.html#filepos208437)
-
-> > [造纸行业和家电行业有多大差异？](index_split_041.html#filepos213053)
-
-> > [行业差异如何影响造纸企业和彩电生产企业的财务数据？](index_split_042.html#filepos217068)
-
-> > [造纸企业的财务数据经历了怎样的动态变化？](index_split_043.html#filepos222719)
-
-> > [彩电生产企业的变化趋势是怎样的？](index_split_044.html#filepos227418)
-
-> > [战略定位和执行如何影响企业的财务数据？](index_split_045.html#filepos233918)
-
-[怎样的公司才算是好公司？](index_split_046.html#filepos241442)
-
-> > [好公司是什么样的？](index_split_046.html#filepos241554)
-
-> > [衡量企业投资资本回报率的及格线是什么？](index_split_047.html#filepos248760)
-
-> > [投资资本成本怎么算？](index_split_048.html#filepos252383)
-
-> > [什么是赚钱？](index_split_049.html#filepos260003)
-
-> > [企业靠什么赚钱？](index_split_050.html#filepos263848)
-
-> > [股东提高收益得依靠什么？](index_split_051.html#filepos266134)
-
-[给自己的公司照镜子](index_split_052.html#filepos270757)
-
-> > [这是一家怎样的企业？](index_split_052.html#filepos270860)
-
-> > [A公司怎样一步步输掉成本？](index_split_053.html#filepos275667)
-
-> > [A公司怎样在费用上落了下风？](index_split_054.html#filepos281218)
-
-> > [A公司的周转率为什么会被“秒杀”？](index_split_055.html#filepos287684)
-
-> > [未来的A公司会变成什么样？](index_split_056.html#filepos294022)
-
-[把控风险的要诀](index_split_057.html#filepos299203)
-
-> > [健康企业的现金流有哪些特征？](index_split_057.html#filepos299300)
-
-> > [各种现金流都为正的企业是不是很赞？](index_split_058.html#filepos302469)
-
-> > [投资活动现金流为负的企业要关注什么？](index_split_059.html#filepos305118)
-
-> > [只有健康经营活动现金流的企业是好还是坏？](index_split_060.html#filepos308443)
-
-> > [经营活动现金流为负的企业怎么样？](index_split_061.html#filepos314640)
-
-> > [三张报表之间有何牵连？](index_split_062.html#filepos319353)
-
-> > [为什么利润表通常比现金流量表更重要？](index_split_063.html#filepos326575)
-
-> > [什么情况下现金流量表比利润表重要？](index_split_064.html#filepos328429)
-
-> > [什么样的公司更应该关注现金流量？](index_split_065.html#filepos330818)
-
-> > [什么样的公司更关注利润？](index_split_066.html#filepos336282)
-
-> > [利润和现金流究竟哪个更重要？](index_split_067.html#filepos339470)
-
-[终曲](index_split_068.html#filepos341921)
-
-> > [财务分析应用在哪些领域？](index_split_068.html#filepos342003)
-
-> > [在企业内部决策中该如何应用财务数据？](index_split_069.html#filepos344442)
-
-> > [在企业投资决策中如何应用财务数据？](index_split_070.html#filepos347322)
 
 推荐序
 
@@ -478,7 +319,7 @@
 
 其实，资产和费用之间有一个很大的共同之处，就是都得花钱。但如果这笔钱可以换来一个对将来有用的东西，那它就是资产。如果这笔钱花完就完了，那它就是费用。而这6万元换来了一批能使用6个月的办公用品，所以这是一项对未来有用的支出，它符合资产的一般概念，所以它是一项资产。
 
-但这批办公用品无疑会在6个月之内用光，这6万元最终将会变成小张公司这6个月的办公费用。它最初的确是一笔资产，但随着企业的正常运营和时间的流逝，它最终变成了一笔费用，这就叫待摊费用。比如预付的房租、预付的广告费用，甚至开办一家企业所需要的开办费，都是待摊费用。[1](index_split_071.html#filepos353565)
+但这批办公用品无疑会在6个月之内用光，这6万元最终将会变成小张公司这6个月的办公费用。它最初的确是一笔资产，但随着企业的正常运营和时间的流逝，它最终变成了一笔费用，这就叫待摊费用。比如预付的房租、预付的广告费用，甚至开办一家企业所需要的开办费，都是待摊费用。1
 
 刚才所介绍的货币资金、应收账款、其他应收款、预付账款、存货都是企业的流动资产，各项流动资产在资产负债表中是按照它们各自转换为现金的速度来排序的。
 
@@ -2446,4 +2287,4 @@ A公司资产周转率低也是因为受到了其他因素的影响，这些因�
 
 从这个意义上说，投资决策和财务分析同样有非常密切的关系，财务数据在企业的投资决策中扮演了非常重要的角色。对于管理层来说，这个分析能帮助他们提高决策的效用和价值，了解企业目前在管理上的软肋。
 
-[[1]](index_split_005.html#filepos37347)2007年起实施的新企业会计准则取消了待摊费用项目，上面提到的办公用品被归入“周转材料”一项，预付租金、广告费等则被直接记入相应的费用，但是那些超过一年的待摊费用仍然被记录在待摊费用中，具体是下面将要谈到的“非流动资产”中记录“长期待摊费用”项目。
+[1]2007年起实施的新企业会计准则取消了待摊费用项目，上面提到的办公用品被归入“周转材料”一项，预付租金、广告费等则被直接记入相应的费用，但是那些超过一年的待摊费用仍然被记录在待摊费用中，具体是下面将要谈到的“非流动资产”中记录“长期待摊费用”项目。
