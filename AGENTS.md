@@ -223,6 +223,42 @@ thsdk 的不同接口支持不同市场。执行分析时，**必须**按以下�
 
 **编码问题处理**：thsdk 返回的 DataFrame 列名可能是乱码，用 `resp.df` 时按 `iloc[:, col_index]` 取值，或直接用 `resp.data`（dict/list）避免编码问题。
 
+### 信号冲突裁决规则
+
+当不同分析维度信号矛盾时（如技术面看空但估值面看多），按以下优先级裁决：
+
+1. **价格行为**（K线形态、趋势阶段）— 最高权重
+2. **成交量确认** — 验证价格行为有效性
+3. **催化事件/时间线** — 若有即将兑现的催化剂，可覆盖价格行为
+4. **估值** — 短线分析中权重最低（PE 可继续压缩）
+
+**中长线分析优先级**：估值安全边际 > 基本面质量 > 周期位置 > 技术面
+
+裁决原则：高优先级信号与低优先级信号矛盾时，以高优先级为准，但必须在报告中明确说明"尽管估值偏低，价格行为显示派发阶段，因此不建议此时入场"。**不能回避矛盾，必须正面裁决。**
+
+### 输出质量验证（强制）
+
+每次分析完成后、输出给用户前，必须执行以下检查：
+
+- [ ] 所有模板中的空白字段已替换为实际数据（无遗漏）
+- [ ] 同一数据在不同板块一致（如52周高低、市值、涨跌幅跨板块一致）
+- [ ] 概率评估有方法论依据（引用基准概率+调整逻辑，不能凭感觉给出数字）
+- [ ] R:R ≥ 1:1.5（否则明确标注"不推荐交易"）
+- [ ] 入场规则包含确认条件（不仅是价格区间，必须有成交量/指标/确认信号）
+- [ ] 矛盾信号已用信号优先级规则裁决并说明
+- [ ] 仓位计算已给出具体数值（即使是示例计算）
+
+### 边缘场景处理
+
+| 场景 | 判断标准 | 处理方式 |
+|------|----------|----------|
+| IPO新股（<60交易日） | klines返回数据不足60根 | K线板块标注"数据不足"；估值用行业均值替代 |
+| ST/特殊处理股 | 名称含"ST" | 涨跌停按5%计算；风险提示"特殊处理股票，风险极高" |
+| 停牌股 | 成交量=0 | 标注"当前停牌"，仅分析停牌前数据和复牌预期 |
+| 亏损公司 | 净利润<0 | PE标注"亏损，PE无意义"；改用PS或行业对标估值 |
+| 周期股高位 | 行业为有色/化工/钢铁且PE极低 | PE在周期高点失真，需结合PB和产能周期判断 |
+| 跨市场对比 | 混合A股/美股/港股 | 注意汇率换算、会计准则差异、流动性差异 |
+
 ## Books (`doc/`) — 书籍理论是分析框架，不是装饰
 
 仓库包含 `doc/` 目录下所有 .md 格式的投资经典中文译本（数量随目录自动增减，与 .epub/.mobi/.azw3 双格式配套）：
@@ -295,7 +331,7 @@ Select-String -Path doc\*.md -Pattern "K线|趋势|形态|技术|蜡烛图|成�
 
 在开始 `### 执行流程` 之前，必须先执行智能筛选，从所有书籍中选出最相关的 Top 3-5 本，避免全量搜索的低效。
 
-**总书数：动态（`doc/*.md` 下的所有书籍），涵盖技术分析、价值投资、财报分析、投资心理、宏观经济等大类。**
+**总书数：动态（`doc/*.md` 下的所有书籍，当前 32 本），涵盖技术分析、价值投资、财报分析、投资心理、宏观经济等大类。**
 
 #### 第一步：扫描所有书籍
 
@@ -467,9 +503,9 @@ foreach ($f in Get-ChildItem doc/*.md) { Select-String -Path $f -Pattern "趋势
 ## Git
 
 - Single `main` branch, origin at `git@github.com:XiaoMing-branch/market-analyse-tool.git`
-- ~5 commits: initial setup + book/prompts + thsdk auth/config + dynamic doc/filtering + prompt fallbacks
+- 14 commits: initial setup → book/prompts → thsdk auth/config → dynamic doc/filtering → prompt fallbacks → message面 rules
 - Author: `Ming <149638375+XiaoMing-branch@users.noreply.github.com>`
-- **`.gitignore` exists** — excludes epub/mobi/azw3, __pycache__/, .env, config.json
+- **`.gitignore` exists** — excludes epub/mobi/azw3, __pycache__/, .env, config.json, output/
 - **`requirements.txt` exists** — locks thsdk~=1.7.18
 - **No tags, no stashes**
 
